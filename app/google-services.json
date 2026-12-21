@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1006558964195",
+    "project_id": "bondhuearnpro",
+    "storage_bucket": "bondhuearnpro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006558964195:android:30caca2f0ea3ff153518d6",
+        "android_client_info": {
+          "package_name": "com.bondhu.earn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAktrJl3AgFlkvD5OZni1zzyGsroyzonqk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
