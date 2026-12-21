@@ -1,15 +1,14 @@
 package com.bondhu.earn;
 
-import android.app.;
-import android.os.;
+import android.app.Activity;
+import android.os.Bundle;
 import android.graphics.Color;
-import android.view.;
-import android.widget.;
+import android.view.Gravity;
+import android.widget.TextView;
 
 public class MainActivity extends Activity {
 
 int purple = Color.rgb(35, 15, 65);
-int gold = Color.rgb(255, 190, 60);
 
 @Override
 public void onCreate(Bundle b) {
