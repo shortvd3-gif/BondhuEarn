@@ -1,24 +1,26 @@
-<?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+package com.bondhu.earn;
 
-    <uses-permission android:name="android.permission.INTERNET"/>
+import android.app.Activity;
+import android.os.Bundle;
+import android.graphics.Color;
+import android.view.Gravity;
+import android.widget.TextView;
 
-    <application
-        android:allowBackup="true"
-        android:label="Bondhu Earn Pro"
-        android:theme="@android:style/Theme.Material.NoActionBar"
-        android:usesCleartextTraffic="false">
+public class MainActivity extends Activity {
 
-        <activity
-            android:name=".MainActivity"
-            android:exported="true">
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
 
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN"/>
-                <category android:name="android.intent.category.LAUNCHER"/>
-            </intent-filter>
+        TextView text = new TextView(this);
 
-        </activity>
+        text.setText("BONDHU EARN PRO\n\nAPP RUNNING SUCCESSFULLY!");
 
-    </application>
-</manifest>
+        text.setTextColor(Color.WHITE);
+        text.setTextSize(24);
+        text.setGravity(Gravity.CENTER);
+        text.setBackgroundColor(Color.rgb(35, 15, 65));
+
+        setContentView(text);
+    }
+}
